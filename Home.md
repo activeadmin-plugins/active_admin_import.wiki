@@ -1,7 +1,6 @@
 Wiki contains miscellaneous examples of active_admin_import usage.
-Default options are
 
-
+For default options
 
 ```ruby    
     back: {action: :import},
@@ -13,3 +12,10 @@ Default options are
     plural_resource_label: config.plural_resource_label,
 ```    
 
+call without arguments
+
+```ruby
+ ActiveAdmin.register Post  do
+    active_admin_import
+ end
+```
