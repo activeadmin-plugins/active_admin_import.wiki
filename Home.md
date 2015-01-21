@@ -1,1 +1,0 @@
-Wiki contains miscellaneous examples of active_admin_import usage
