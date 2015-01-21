@@ -1,3 +1,4 @@
+before each bulk insert we're deleting records with the same ids
 ```ruby
      ActiveAdmin.register Post  do
         active_admin_import({
