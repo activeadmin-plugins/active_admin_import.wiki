@@ -19,3 +19,22 @@ call without arguments
     active_admin_import
  end
 ```
+
+FYI, current user should be authorized to perform impiorts
+
+
+Cancan(can) Example
+
+```ruby
+class Ability
+  include CanCan::Ability
+  def initialize(user)
+    ...
+    can :import, Payment
+    ...
+  end
+end
+
+```
+
+
