@@ -20,7 +20,7 @@ call without arguments
  end
 ```
 
-FYI, current user should be authorized to perform impiorts
+FYI, current user should be authorized to perform imports
 
 
 Cancan(can) Example
