@@ -15,9 +15,9 @@ plural_resource_label: config.plural_resource_label,
 call without arguments
 
 ```ruby
- ActiveAdmin.register Post  do
-    active_admin_import
- end
+ActiveAdmin.register Post  do
+   active_admin_import
+end
 ```
 
 FYI, current user should be authorized to perform imports
@@ -34,7 +34,6 @@ class Ability
     ...
   end
 end
-
 ```
 
 
