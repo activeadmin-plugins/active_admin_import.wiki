@@ -5,7 +5,7 @@ For default options
 ```ruby    
 back: { action: :import },
 csv_options: {},
-template: "admin/import",
+template: 'admin/import',
 fetch_extra_options_from_params: [],
 resource_class: config.resource_class,
 resource_label:  config.resource_label,
