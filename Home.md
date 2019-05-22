@@ -3,7 +3,7 @@ Wiki contains miscellaneous examples of active_admin_import usage.
 For default options
 
 ```ruby    
-back: {action: :import},
+back: { action: :import },
 csv_options: {},
 template: "admin/import",
 fetch_extra_options_from_params: [],
