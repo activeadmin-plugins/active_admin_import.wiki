@@ -1,4 +1,4 @@
-active_admin_import has the ability to skip CSV columns (Available from 3.1.0 version.).
+active_admin_import has the ability to skip CSV columns (Available from 3.1.0 version).
 
 This is useful when the CSV file has some unnecessary columns.
 
